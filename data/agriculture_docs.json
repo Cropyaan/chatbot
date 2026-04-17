@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "Rice Cultivation Guide for Kharif Season: Rice is the staple crop of India and is primarily grown during the Kharif season (June-November). Land preparation should begin 3-4 weeks before transplanting. Puddling the field 2-3 times ensures proper water retention. Recommended seed rate is 20-25 kg per acre for transplanted rice. Popular varieties include BPT-5204 (Samba Mahsuri), MTU-1010, and IR-64. Nursery should be raised 21-25 days before transplanting. Apply 2-3 tonnes of FYM or compost per acre during land preparation. Basal fertilizer application: 50 kg DAP + 25 kg MOP per acre at the time of transplanting.",
+    "metadata": {"topic": "rice", "category": "cultivation"}
+  },
+  {
+    "id": 2,
+    "text": "Rice Water Management: Maintain 2-5 cm standing water during the vegetative stage. Drain the field 10 days before harvest. Alternate wetting and drying (AWD) technique can save 20-30% water without yield loss. During the tillering stage, maintain continuous flooding of 3-5 cm. Reduce water level during the reproductive stage to 2-3 cm. Complete drainage during the grain filling stage helps in uniform maturity. Avoid water stress during flowering as it can reduce yield by 30-50%.",
+    "metadata": {"topic": "rice", "category": "water_management"}
+  },
+  {
+    "id": 3,
+    "text": "Cotton Pest Management: Major pests in cotton include American bollworm (Helicoverpa armigera), pink bollworm, and whitefly. For bollworm control, install pheromone traps (5 per acre) and use Neem-based pesticides (Azadirachtin 1500 ppm at 5ml/liter). For whitefly, spray Thiamethoxam 25 WG at 0.5g/liter or Diafenthiuron 50 WP at 1.2g/liter. Monitor pest populations weekly. Spray early morning or late evening. Rotate pesticides to prevent resistance. Use Bt cotton varieties for bollworm resistance. Apply Trichoderma viride at 4g/kg seed as seed treatment.",
+    "metadata": {"topic": "cotton", "category": "pest_management"}
+  },
+  {
+    "id": 4,
+    "text": "Organic Farming Practices: Start by getting soil tested at your nearest Krishi Vigyan Kendra. Use green manure crops like Dhaincha (Sesbania) or Sunhemp before main crop planting. Prepare Jeevamrutha: Mix 10 kg cow dung + 10 liters cow urine + 2 kg jaggery + 2 kg pulse flour + handful of soil in 200 liters water. Ferment for 48 hours. Apply 200 liters per acre every 15 days. For pest control, prepare Neemastra: Crush 5 kg neem leaves in 100 liters water, add 5 liters cow urine, ferment for 24 hours. Spray at 10% concentration.",
+    "metadata": {"topic": "organic_farming", "category": "practices"}
+  },
+  {
+    "id": 5,
+    "text": "Tomato Cultivation: Tomato grows best in temperatures between 20-30°C. Transplant seedlings 25-30 days after sowing. Spacing: 60cm x 45cm for determinate varieties, 90cm x 60cm for indeterminate. Apply 10 tonnes FYM, 100 kg Urea, 150 kg SSP, 50 kg MOP per acre. Stake plants when they reach 30 cm height. Prune suckers in indeterminate varieties. Major diseases include early blight, late blight, and bacterial wilt. For early blight, spray Mancozeb 75 WP at 2.5g/liter. Harvest when fruits turn 50-75% red.",
+    "metadata": {"topic": "tomato", "category": "cultivation"}
+  },
+  {
+    "id": 6,
+    "text": "Soil Health and Fertilizer Management: Get soil tested every 2 years. Ideal soil pH for most crops is 6.0-7.5. For acidic soils (pH < 6), apply lime at 2-4 quintals per acre. For alkaline soils (pH > 8), apply gypsum at 2-3 quintals per acre. Nitrogen (N) promotes vegetative growth - apply in splits. Phosphorus (P) helps root development - apply as basal dose. Potassium (K) improves fruit quality and disease resistance. Micronutrients: Apply Zinc Sulphate at 10 kg/acre if zinc deficient. Apply Borax at 4 kg/acre for boron deficiency.",
+    "metadata": {"topic": "soil", "category": "fertilizer"}
+  },
+  {
+    "id": 7,
+    "text": "Groundnut Cultivation in Andhra Pradesh and Telangana: Best season is Kharif (June-July) and Rabi (November-December). Recommended varieties: K-6, K-9, ICGV-91114, Narayani. Seed rate: 50-60 kg per acre for spreading type, 40-50 kg for bunch type. Treat seeds with Thiram at 3g/kg + Rhizobium culture. Apply 2 tonnes FYM + 80 kg SSP + 40 kg MOP + 200 kg gypsum per acre. Gypsum should be applied at flowering stage (40-45 DAS). Harvest when 70-80% leaves turn yellow and inner shell shows dark tanning.",
+    "metadata": {"topic": "groundnut", "category": "cultivation"}
+  },
+  {
+    "id": 8,
+    "text": "Chilli Cultivation and Processing: Transplant seedlings at 45-60 days age. Spacing 60x45 cm. Apply 80 kg Urea, 100 kg DAP, 50 kg MOP per acre in 3 splits. Major diseases: leaf curl (caused by whitefly-transmitted virus), anthracnose, and powdery mildew. For leaf curl, control whitefly vectors. For anthracnose, spray Carbendazim 50 WP at 1g/liter. Harvest green chillies at 60-70 days, dry red chillies at 90-120 days. For drying, spread chillies on clean floor under sun for 7-10 days. Moisture content should be below 10% for storage.",
+    "metadata": {"topic": "chilli", "category": "cultivation"}
+  },
+  {
+    "id": 9,
+    "text": "Irrigation Methods for Small Farms: Drip irrigation saves 40-60% water compared to flood irrigation. Sprinkler irrigation is suitable for field crops like wheat and groundnut. Furrow irrigation is best for row crops like sugarcane and cotton. For drip irrigation: use 16mm laterals with 4 LPH drippers. Government subsidies available: 55% for small farmers, 45% for others under PMKSY. Mulching with plastic or straw reduces water evaporation by 25-30%. Schedule irrigation based on crop critical stages: flowering, grain filling, and pod formation.",
+    "metadata": {"topic": "irrigation", "category": "methods"}
+  },
+  {
+    "id": 10,
+    "text": "Crop Insurance and Government Schemes: Pradhan Mantri Fasal Bima Yojana (PMFBY) covers all food crops, oilseeds, and commercial/horticultural crops. Premium rates: Kharif 2%, Rabi 1.5%, commercial crops 5%. Last date for enrollment: 31st July for Kharif, 31st December for Rabi. Apply through CSC centers, bank branches, or PMFBY mobile app. Other schemes: PM-KISAN provides Rs 6000/year in 3 installments. Kisan Credit Card (KCC) offers loans at 4% interest rate. Soil Health Card scheme provides free soil testing and fertilizer recommendations.",
+    "metadata": {"topic": "government_schemes", "category": "insurance"}
+  },
+  {
+    "id": 11,
+    "text": "Turmeric Cultivation Guide: Turmeric requires well-drained loamy soil with pH 5.5-7.5. Plant rhizomes in June-July at 30x20 cm spacing. Seed rate: 600-800 kg per acre. Apply 10 tonnes FYM + 60 kg Urea + 60 kg SSP + 60 kg MOP per acre. Earthing up at 45 and 90 days after planting. Mulch with green leaves at 2 tonnes per acre immediately after planting and again at 45 days. Major diseases: rhizome rot (drench with Metalaxyl + Mancozeb). Harvest at 7-9 months when leaves dry up. Yield: 8-10 tonnes fresh rhizomes per acre.",
+    "metadata": {"topic": "turmeric", "category": "cultivation"}
+  },
+  {
+    "id": 12,
+    "text": "Post-Harvest Management and Storage: Dry grains to moisture content below 12% before storage. Use hermetic storage bags (Super Grain bags) for small quantities. For large storage, use metal bins with proper fumigation. Fumigate with Aluminium Phosphide tablets (3g tablets, 15-21 tablets per 10 tonnes). Keep stored produce away from walls and floor using wooden dunnage. Check stored grains every 15 days for temperature and insect activity. For vegetables, use zero-energy cool chambers for short-term storage (7-10 days). Grade and pack produce properly for better market price.",
+    "metadata": {"topic": "post_harvest", "category": "storage"}
+  }
+]
